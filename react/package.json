@@ -1,0 +1,49 @@
+{
+  "name": "invoice-approval-payment-tracker",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "node scripts/copy-pdf-engine.mjs && vite --host 127.0.0.1",
+    "fixture": "node scripts/generate-fixture.mjs",
+    "build": "node scripts/copy-pdf-engine.mjs && tsc -b && vite build && node scripts/precompress.mjs",
+    "test": "node --test \"tests/*.test.ts\"",
+    "start": "node server.mjs"
+  },
+  "dependencies": {
+    "@syncfusion/ej2-react-buttons": "35.2.12",
+    "@syncfusion/ej2-react-calendars": "35.2.12",
+    "@syncfusion/ej2-react-charts": "35.2.12",
+    "@syncfusion/ej2-react-documenteditor": "35.2.12",
+    "@syncfusion/ej2-react-dropdowns": "35.2.12",
+    "@syncfusion/ej2-react-filemanager": "35.2.12",
+    "@syncfusion/ej2-react-grids": "35.2.12",
+    "@syncfusion/ej2-react-inputs": "35.2.12",
+    "@syncfusion/ej2-react-kanban": "35.2.12",
+    "@syncfusion/ej2-react-navigations": "35.2.12",
+    "@syncfusion/ej2-react-notifications": "35.2.12",
+    "@syncfusion/ej2-react-pdfviewer": "35.2.12",
+    "@syncfusion/ej2-react-popups": "35.2.12",
+    "@syncfusion/ej2-tailwind3-dark-theme": "35.2.12",
+    "@syncfusion/ej2-tailwind3-theme": "35.2.12",
+    "lucide-react": "1.96.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "react-router-dom": "7.18.8"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "4.3.3",
+    "@types/node": "26.6.12",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "tailwindcss": "4.3.3",
+    "typescript": "7.1.2",
+    "vite": "8.4.6"
+  },
+  "overrides": {
+    "@syncfusion/ej2-inputs": "35.2.17"
+  }
+}
